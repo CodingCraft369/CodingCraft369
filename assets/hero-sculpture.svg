@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-labelledby="title desc">
+  <title id="title">S.S.S — Abstract Violet Chrome Hero Sculpture</title>
+  <desc id="desc">Neo-editorial digital art composition featuring S.S.S display typography, Japanese signature tagline, and an abstract 3D-styled violet liquid-chrome sculpture on obsidian black.</desc>
+  <defs>
+    <radialGradient id="obsidianAura" cx="68%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#7546DC" stop-opacity="0.34"/>
+      <stop offset="42%" stop-color="#2B1659" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#08080A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coreHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#B9A0FF" stop-opacity="0.40"/>
+      <stop offset="45%" stop-color="#7546DC" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#08080A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="liquidChromeA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="16%" stop-color="#C5C5D0"/>
+      <stop offset="38%" stop-color="#1E1730"/>
+      <stop offset="56%" stop-color="#7546DC"/>
+      <stop offset="74%" stop-color="#B9A0FF"/>
+      <stop offset="88%" stop-color="#221D2E"/>
+      <stop offset="100%" stop-color="#C5C5D0"/>
+    </linearGradient>
+    <linearGradient id="liquidChromeB" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#B9A0FF"/>
+      <stop offset="22%" stop-color="#7546DC"/>
+      <stop offset="48%" stop-color="#0C0A14"/>
+      <stop offset="68%" stop-color="#D9D9E4"/>
+      <stop offset="84%" stop-color="#5331A3"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="liquidChromeCore" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="22%" stop-color="#C5C5D0"/>
+      <stop offset="50%" stop-color="#3A2273"/>
+      <stop offset="76%" stop-color="#7546DC"/>
+      <stop offset="100%" stop-color="#B9A0FF"/>
+    </linearGradient>
+    <linearGradient id="silverType" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#C5C5D0"/>
+      <stop offset="100%" stop-color="#8A8896"/>
+    </linearGradient>
+    <linearGradient id="violetRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7546DC"/>
+      <stop offset="60%" stop-color="#B9A0FF"/>
+      <stop offset="100%" stop-color="#302B39" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="mercuryOrb" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="26%" stop-color="#C5C5D0"/>
+      <stop offset="58%" stop-color="#7546DC"/>
+      <stop offset="85%" stop-color="#19112D"/>
+      <stop offset="100%" stop-color="#B9A0FF"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Obsidian Canvas -->
+  <rect width="1200" height="620" rx="12" fill="#08080A"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="618.5" rx="11.25" fill="none" stroke="#302B39" stroke-width="1.5"/>
+
+  <!-- Subtle architectural grid -->
+  <g stroke="#302B39" stroke-width="0.6" opacity="0.45">
+    <line x1="60" y1="74" x2="1140" y2="74"/>
+    <line x1="60" y1="546" x2="1140" y2="546"/>
+    <line x1="510" y1="74" x2="510" y2="546" stroke-dasharray="2 6"/>
+    <line x1="825" y1="74" x2="825" y2="546" stroke-dasharray="2 6"/>
+  </g>
+
+  <!-- Corner Registration Marks -->
+  <path d="M24 44 V24 H44" fill="none" stroke="#7546DC" stroke-width="1.4"/>
+  <path d="M1156 24 H1176 V44" fill="none" stroke="#C5C5D0" stroke-width="1.4"/>
+  <path d="M24 576 V596 H44" fill="none" stroke="#C5C5D0" stroke-width="1.4"/>
+  <path d="M1156 596 H1176 V576" fill="none" stroke="#7546DC" stroke-width="1.4"/>
+
+  <!-- Top Telemetry Row -->
+  <text x="60" y="52" fill="#92909C" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="2.8">EDITION 00 // CODINGCRAFT369</text>
+  <text x="1140" y="52" text-anchor="end" fill="#92909C" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="2.8">STUDY: VIOLET CHROME</text>
+
+  <!-- Atmospheric Violet Studio Glow -->
+  <ellipse cx="835" cy="310" rx="340" ry="260" fill="url(#obsidianAura)"/>
+  <circle cx="835" cy="310" r="190" fill="url(#coreHalo)"/>
+
+  <!-- ═══ ABSTRACT 3D-STYLED VIOLET CHROME SCULPTURE (VECTOR) ═══ -->
+  <g transform="translate(835, 310)">
+    <!-- Architectural orbital ellipses -->
+    <ellipse cx="0" cy="0" rx="228" ry="86" transform="rotate(-24)" fill="none" stroke="#302B39" stroke-width="1"/>
+    <ellipse cx="0" cy="0" rx="196" ry="152" transform="rotate(18)" fill="none" stroke="#7546DC" stroke-width="0.9" stroke-dasharray="4 6" opacity="0.65"/>
+    <circle cx="0" cy="0" r="172" fill="none" stroke="#C5C5D0" stroke-width="0.6" opacity="0.25"/>
+
+    <!-- Back sculptural liquid loop -->
+    <path d="M-155,-45 C-185,-145 -25,-195 75,-125 C175,-55 185,95 95,150 C5,205 -125,135 -140,25 C-150,-50 -60,-95 10,-65"
+          fill="none" stroke="url(#liquidChromeB)" stroke-width="38" stroke-linecap="round" opacity="0.88"/>
+    <path d="M-155,-45 C-185,-145 -25,-195 75,-125 C175,-55 185,95 95,150"
+          fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-opacity="0.55" stroke-linecap="round"/>
+
+    <!-- Primary sweeping liquid-chrome torus ribbon -->
+    <path d="M-135,78 C-190,-22 -95,-165 32,-148 C158,-132 195,8 122,95 C48,182 -82,175 -135,78 Z"
+          fill="none" stroke="#08080A" stroke-width="52" opacity="0.72"/>
+    <path d="M-135,78 C-190,-22 -95,-165 32,-148 C158,-132 195,8 122,95 C48,182 -82,175 -135,78 Z"
+          fill="none" stroke="url(#liquidChromeA)" stroke-width="40"/>
+    <!-- Specular catchlights along primary ribbon -->
+    <path d="M-128,45 C-152,-38 -75,-142 30,-132 C98,-126 140,-75 148,-12"
+          fill="none" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.75" stroke-linecap="round"/>
+    <path d="M112,88 C48,162 -65,160 -118,86"
+          fill="none" stroke="#B9A0FF" stroke-width="2.2" stroke-opacity="0.8" stroke-linecap="round"/>
+
+    <!-- Interlocking diagonal sculptural fold -->
+    <path d="M-95,-118 C-15,-168 122,-88 112,24 C102,135 -28,165 -98,92 C-145,42 -128,-58 -52,-82"
+          fill="none" stroke="#08080A" stroke-width="36" opacity="0.68" stroke-linecap="round"/>
+    <path d="M-95,-118 C-15,-168 122,-88 112,24 C102,135 -28,165 -98,92 C-145,42 -128,-58 -52,-82"
+          fill="none" stroke="url(#liquidChromeB)" stroke-width="26" stroke-linecap="round"/>
+    <path d="M-85,-112 C-12,-152 104,-80 100,18"
+          fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.7" stroke-linecap="round"/>
+
+    <!-- Inner molten chrome core (smooth organic ellipsoid) -->
+    <ellipse cx="0" cy="-2" rx="56" ry="62" transform="rotate(-18)" fill="url(#liquidChromeCore)" stroke="#B9A0FF" stroke-width="1.2" stroke-opacity="0.65"/>
+    <ellipse cx="-16" cy="-24" rx="20" ry="9" transform="rotate(-32 -16 -24)" fill="#FFFFFF" opacity="0.42"/>
+
+    <!-- Orbiting liquid-mercury spheres -->
+    <circle cx="176" cy="-86" r="14" fill="url(#mercuryOrb)" stroke="#C5C5D0" stroke-width="0.6"/>
+    <circle cx="-178" cy="108" r="10" fill="url(#mercuryOrb)" stroke="#B9A0FF" stroke-width="0.6"/>
+    <circle cx="48" cy="178" r="6" fill="#B9A0FF"/>
+    <circle cx="-164" cy="-120" r="4" fill="#C5C5D0"/>
+  </g>
+
+  <!-- ═══ EDITORIAL TYPOGRAPHY COLUMN (LEFT) ═══ -->
+  <g transform="translate(60, 128)">
+    <!-- Monogram index pill -->
+    <rect x="0" y="0" width="166" height="26" rx="3" fill="#12101A" stroke="#7546DC" stroke-width="1"/>
+    <circle cx="14" cy="13" r="3" fill="#B9A0FF"/>
+    <text x="26" y="17" fill="#C5C5D0" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" letter-spacing="2">DIGITAL IDENTITY</text>
+
+    <!-- Large Display S.S.S -->
+    <text x="-4" y="138" fill="url(#silverType)" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="104" font-weight="700" letter-spacing="10">S.S.S</text>
+
+    <!-- Accent rule -->
+    <rect x="2" y="160" width="380" height="2" fill="url(#violetRule)"/>
+
+    <!-- Japanese Signature Tagline (preserved verbatim) -->
+    <text x="2" y="206" fill="#B9A0FF" font-family="'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Meiryo', 'Noto Sans JP', sans-serif" font-size="25" font-weight="500" letter-spacing="6">テクノロジーオタク</text>
+
+    <!-- Role Title -->
+    <text x="2" y="246" fill="#C5C5D0" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="600" letter-spacing="4.2">SOFTWARE ENGINEER &amp; DIGITAL ARTIST</text>
+
+    <!-- Philosophy line -->
+    <text x="2" y="294" fill="#92909C" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" letter-spacing="0.4">Technology is not merely something I use.</text>
+    <text x="2" y="316" fill="#92909C" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" letter-spacing="0.4">It is a medium through which I create.</text>
+
+    <!-- Bottom coordinate bar -->
+    <g transform="translate(0, 358)">
+      <line x1="0" y1="0" x2="380" y2="0" stroke="#302B39" stroke-width="1"/>
+      <text x="0" y="22" fill="#92909C" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" letter-spacing="2">GITHUB // CODINGCRAFT369</text>
+      <text x="380" y="22" text-anchor="end" fill="#7546DC" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" letter-spacing="2">INDEX 00–08</text>
+    </g>
+  </g>
+
+  <!-- Bottom Technical Footer Bar -->
+  <text x="60" y="582" fill="#92909C" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" letter-spacing="2.2">ENGINEERING × ART × IMAGINATION</text>
+  <text x="1140" y="582" text-anchor="end" fill="#92909C" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" letter-spacing="2.2">#08080A · #7546DC · #C5C5D0</text>
+</svg>
