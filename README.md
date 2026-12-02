@@ -95,7 +95,7 @@
       <td rowspan="4" width="32%" valign="top">
         <p align="center">
           <a href="https://github.com/CodingCraft369">
-            <img src="assets/sss-pf.jpg" width="52" height="52" alt="S.S.S Monogram" />
+            <img src="assets/sss-pf.png" width="52" height="52" alt="S.S.S Avatar" />
           </a>
           <br />
           <strong>S.S.S</strong><br />
@@ -359,7 +359,7 @@
 
 <p align="center">
   <a href="https://github.com/CodingCraft369">
-    <img src="assets/sss-pf.jpg" width="34" height="34" alt="S.S.S Monogram" />
+    <img src="assets/sss-pf.png" width="34" height="34" alt="S.S.S Avatar" />
   </a>
   <br />
   <strong>S.S.S</strong> &nbsp;·&nbsp; テクノロジーオタク &nbsp;·&nbsp; <sub>Software Engineer &amp; Digital Artist</sub>
