@@ -1,4 +1,4 @@
-# 💫 About Me<img src="./assets/Mochi Mochi Peach Cat & Friend 2.gif" alt="Screenshot" width="89px" style="position: absolute; top:-7px;">
+# 💫 About Me<img src="./assets/Mochi Mochi Peach Cat & Friend 2.gif" alt="Screenshot" width="89px" style="position: absolute; top:-9px;">
 
 : 
 I 'am 17y old <br>And I might be lazy on response.<br>And I like to experiment and explore new things. 
